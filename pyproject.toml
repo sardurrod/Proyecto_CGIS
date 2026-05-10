@@ -1,0 +1,6 @@
+[project]
+name = "proyecto-mongodb-tkinter"
+version = "1.0.0"
+description = "Aplicación Tkinter conectada a MongoDB"
+requires-python = ">=3.10"
+dependencies = ["pymongo==4.10.1"]
