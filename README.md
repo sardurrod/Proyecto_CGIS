@@ -1,4 +1,4 @@
-# Proyecto Tkinter + MongoDB - Estilo Azul
+# Proyecto Tkinter + MongoDB
 
 Aplicación de escritorio en Python para gestionar pacientes y tensiones usando MongoDB.
 
